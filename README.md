@@ -130,3 +130,19 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
+
+
+---
+
+## Validation and engineering roadmap
+
+Distinguish implemented features from planned NER, intent detection and contextual memory. Document the actual model, startup steps and example interactions.
+
+The items below are planned improvements, **not completed or verified results**.
+
+- [ ] Test setup in a clean environment and document exact run commands.
+- [ ] Add automated tests for core behavior and common errors.
+- [ ] Document dataset/source provenance and representative sample output.
+- [ ] Publish reproducible evaluation metrics or explain why they are not applicable.
+- [ ] Add a screenshot or demo and document limitations.
+- [ ] Keep secrets and generated artifacts out of version control.
